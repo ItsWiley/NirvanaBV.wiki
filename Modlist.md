@@ -1,16 +1,16 @@
-## **[Animatica](https://www.curseforge.com/minecraft/mc-mods/animatica)**
+# **[Animatica](https://www.curseforge.com/minecraft/mc-mods/animatica)**
 A mod for loading OptiFine animations via the MCPatcher animated texture format.
 
 
-## **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**
+# **[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)**
 Adds some useful information about food/hunger to the HUD.
 
 
-## **[Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-fabric)**
+# **[Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-fabric)**
 This mod's sole purpose in this pack is to help other mods to work. It's an intermediary API aimed to ease developing multiplatform mods.
 
 
-## **[Auto Config Updated API](https://www.curseforge.com/minecraft/mc-mods/auto-config-updated-api)**
+# **[Auto Config Updated API](https://www.curseforge.com/minecraft/mc-mods/auto-config-updated-api)**
 This mod's sole purpose in this pack is to help other mods to work. It generates configs for certain mods.
 
 
