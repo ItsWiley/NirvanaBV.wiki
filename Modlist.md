@@ -25,6 +25,8 @@ Displays ping in milliseconds on playerlist.
 ## **[Better Sodium Video Settings Button](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button)**
 Reintroduces the vanilla video settings screen when using sodium, moves sodium video settings to a button on the vanilla video settings screen.
 
+## **[Chat Heads](https://www.curseforge.com/minecraft/mc-mods/chat-heads)**
+Shows heads of players that send messages in chat.
 
 ## **[CIT Resewn](https://www.curseforge.com/minecraft/mc-mods/cit-resewn)**
 This mod re-implements MCPatcher/Optifine's custom item textures.
