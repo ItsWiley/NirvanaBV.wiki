@@ -1,4 +1,8 @@
+## Installation Guide
+
 ## Controls
+
+## How To: Mod Configuration 
 
 ## How To: Litematica
 
