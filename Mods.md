@@ -71,7 +71,7 @@ This mod's purpose is to improve performance, more specifically, memory usage.
 This mod's sole purpose in this pack is to help other mods to work. Sodium addon providing support for the Fabric Rendering API, based on Indigo.
 
 ## **[Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)**
-Adds more info to HUD, such as inventory, potion timers, and armor/item durability. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Getting-Started#how-to-gui-editing)
+Adds more info to HUD, such as inventory, potion timers, and armor/item durability. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#gui-editing)
 
 ## **[Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders)**
 A shaders mod for Minecraft intended to be compatible with existing ShadersMod/Optifine shaders. This mod includes sodium baked in, which is a performance mod that reimplements Minecraft's rendering engine.
@@ -86,7 +86,7 @@ Makes the initialization of DataFixerUpper "lazy", making the game start more qu
 A simple mod to provide users with NEI-like light level overlay, can be toggled with F7.
 
 ## **[Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)**
-A mod that allows you to load and save schematics, making building and planning easier. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Getting-Started#how-to-litematica)
+A mod that allows you to load and save schematics, making building and planning easier. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#litematica)
 
 ## **[Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium)**
 An general-purpose optimization mod for Minecraft which improves performance by optimizing things such as game physics, mob AI, block ticking, etc.
@@ -110,7 +110,7 @@ This mod improves crashes in Minecraft by providing more data included in the re
 A mod that allows you to zoom in and out using C and scroll.
 
 ## **[Replay Mod](https://www.replaymod.com/)**
-A mod that allows you to record and playback your minecraft gameplay. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Getting-Started#how-to-replay-mod)
+A mod that allows you to record and playback your minecraft gameplay. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#replay-mod)
 
 ## **[Roughly Enough Items Fabric](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)**
 A sidebar in your inventory/crafting window that shows a list of items and how to craft them.
@@ -134,10 +134,10 @@ Provides additional tooltip info for items
 This mod's sole purpose in this pack is to help other mods to work, specifically mods written by tr7zw.
 
 ## **[Xaero's Minimap Fair-play Edition](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)**
-Xaero's minimap keeps the aesthetic of vanilla Minecraft. This is the fair-play version of the mod designed for fair PVP. Features like cave maps and entity radar are disabled in this version of the mod, however most servers survival servers already have these options turned off for the non-fairplay version. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Getting-Started#how-to-gui-editing)
+Xaero's minimap keeps the aesthetic of vanilla Minecraft. This is the fair-play version of the mod designed for fair PVP. Features like cave maps and entity radar are disabled in this version of the mod, however most servers survival servers already have these options turned off for the non-fairplay version. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#gui-editing)
 
 ## **[Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)**
-Xaero's World Map mod adds a self-writing fullscreen map to your Minecraft client. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Getting-Started#how-to-in-game-map)
+Xaero's World Map mod adds a self-writing fullscreen map to your Minecraft client. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#in-game-map)
 
 ## **[Your Options Shall Be Respected]()**
 Allows Nirvana to update without overriding configs players have set.
