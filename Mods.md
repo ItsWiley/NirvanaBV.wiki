@@ -1,3 +1,5 @@
+_(this list is updated to Version 2.2)_
+
 ## **[Animatica](https://www.curseforge.com/minecraft/mc-mods/animatica)**
 A mod for loading OptiFine animations via the MCPatcher animated texture format.
 
