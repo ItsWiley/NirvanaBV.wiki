@@ -141,5 +141,5 @@ Xaero's minimap keeps the aesthetic of vanilla Minecraft. This is the fair-play 
 ## **[Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)**
 Xaero's World Map mod adds a self-writing fullscreen map to your Minecraft client. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#in-game-map)
 
-## **[Your Options Shall Be Respected]()**
+## **[Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr)**
 Allows Nirvana to update without overriding configs players have set.
