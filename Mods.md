@@ -1,4 +1,4 @@
-_(this list is updated to Version 2.2)_
+_(this list is updated to Version 3.1)_
 
 ## **[Animatica](https://www.curseforge.com/minecraft/mc-mods/animatica)**
 A mod for loading OptiFine animations via the MCPatcher animated texture format.
@@ -21,14 +21,14 @@ Displays ping in milliseconds on playerlist.
 ## **[Better Sodium Video Settings Button](https://www.curseforge.com/minecraft/mc-mods/better-sodium-video-settings-button)**
 Reintroduces the vanilla video settings screen when using sodium, moves sodium video settings to a button on the vanilla video settings screen.
 
+## **[Bookshelf](https://www.curseforge.com/minecraft/mc-mods/bookshelf)**
+Bookshelf is a collection of code, frameworks, utilities, and other resources used by other mods.
+
 ## **[Chat Heads](https://www.curseforge.com/minecraft/mc-mods/chat-heads)**
 Shows heads of players that send messages in chat.
 
 ## **[CIT Resewn](https://www.curseforge.com/minecraft/mc-mods/cit-resewn)**
 This mod re-implements MCPatcher/Optifine's custom item textures.
-
-## **[Clear Skies](https://www.curseforge.com/minecraft/mc-mods/clear-skies)**
-Makes the horizon and fog match the sky color.
 
 ## **[Cloth API](https://www.curseforge.com/minecraft/mc-mods/cloth-api)**
 This mod's sole purpose in this pack is to help other mods to work.
@@ -36,20 +36,11 @@ This mod's sole purpose in this pack is to help other mods to work.
 ## **[Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)**
 This mod's sole purpose in this pack is to help other mods to work. Helps some mods to display configs.
 
-
-## **[Colormatic](https://www.curseforge.com/minecraft/mc-mods/colormatic)**
-Allows customization of Minecraft's hardcoded colors with a resource pack, similar to Optifine.
-
-
 ## **[Continuity](https://www.curseforge.com/minecraft/mc-mods/continuity)**
 Allows for efficient connected textures, similar to Optifine.
 
-
 ## **[Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling-for-fabric)**
 Adds a search bar to the Key-Bindings menu
-
-## **[Custom Splash Screen](https://www.curseforge.com/minecraft/mc-mods/custom-splash-screen)**
-Allows customization of Minecraft's loading screen.
 
 ## **[Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)**
 Provides a way to get enchantment descriptions from enchanted books.
@@ -66,8 +57,8 @@ This mod's sole purpose in this pack is to help other mods to work. Its a langua
 ## **[Fabrishot](https://www.curseforge.com/minecraft/mc-mods/fabrishot)**
 Allows very high definition screenshots to be taken using F9.
 
-## **[Hydrogen](https://modrinth.com/mod/hydrogen)**
-This mod's purpose is to improve performance, more specifically, memory usage.
+## **[Hat List](https://www.curseforge.com/minecraft/mc-mods/hat-list)**
+This mod shows the hat layer by default on the tab player list.
 
 ## **[Indium](https://www.curseforge.com/minecraft/mc-mods/indium)**
 This mod's sole purpose in this pack is to help other mods to work. Sodium addon providing support for the Fabric Rendering API, based on Indigo.
@@ -105,17 +96,29 @@ Adds an in-game mod menu to view and config mods you have installed.
 ## **[Not Enough Animations](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations)**
 This mod brings a lot of missing third-person animations from the first-person or modifies them to be better representative to how they should look like or look like in the first-person. 
 
+## **[Oauth Fabric](https://www.curseforge.com/minecraft/mc-mods/oauth-fabric)**
+This mod adds a way to auth within your game in the multiplayer screen.
+
 ## **[Not Enough Crashes](https://www.curseforge.com/minecraft/mc-mods/not-enough-crashes)**
 This mod improves crashes in Minecraft by providing more data included in the report and not closing game upon a crash.
 
 ## **[Ok Zoomer](https://www.curseforge.com/minecraft/mc-mods/ok-zoomer)**
 A mod that allows you to zoom in and out using C and scroll.
 
+## **[Quilt Loading Screen](https://www.curseforge.com/minecraft/mc-mods/quilt-loading-screen)**
+A loading screen that consists of several patches from the Quilt logo falling like snow, which then rapidly fall off the screen once loading ends.
+
+## **[Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options)**
+Replaces Sodium's Options Screen with intention of improving UX.
+
 ## **[Replay Mod](https://www.replaymod.com/)**
 A mod that allows you to record and playback your minecraft gameplay. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#replay-mod)
 
 ## **[Roughly Enough Items Fabric](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)**
 A sidebar in your inventory/crafting window that shows a list of items and how to craft them.
+
+## **[Roughly Enough Resources](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-resources)**
+A REI addon that will show you what blocks spawn at what heights in the world.
 
 ## **[ShulkerBoxTooltip](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip)**
 This mod allows you to see a preview window of a shulker box contents when hovering above it in an inventory by pressing shift.
