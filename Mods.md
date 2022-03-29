@@ -112,7 +112,7 @@ A loading screen that consists of several patches from the Quilt logo falling li
 Replaces Sodium's Options Screen with intention of improving UX.
 
 ## **[Replay Mod](https://www.replaymod.com/)**
-A mod that allows you to record and playback your minecraft gameplay. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#replay-mod)
+A mod that allows you to record and playback your minecraft gameplay. (temporarily removed) [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#replay-mod)
 
 ## **[Roughly Enough Items Fabric](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)**
 A sidebar in your inventory/crafting window that shows a list of items and how to craft them.
