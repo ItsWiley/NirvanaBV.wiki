@@ -19,7 +19,7 @@ _(coming soon)_
 ## Controls
 _(coming soon)_
 ## Playing Multiplayer
-_(coming soon)_
+Most multiplayer Minecraft servers have an outline somewhere in their rules on what is and isn't allowed in terms of client modification, ensure this pack meets those requirements on that server before use.
 
 
 
