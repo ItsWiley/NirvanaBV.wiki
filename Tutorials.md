@@ -4,16 +4,17 @@ _(coming soon)_
 ## Litematica
 [Video Tutorial](https://www.youtube.com/watch?v=KFzyNtyN8qI)
 
-_(better, modpack specific tutorials coming soon)_
+Note that due to server conflicts, the stick tool is replaced with PLACEHOLDER.
 
 ## Replay Mod
+
 [Video Tutorial](https://www.youtube.com/watch?v=3aCrj9g2TqE)
 
 [Recording Docs](https://www.replaymod.com/docs/#recording)
 
 [Replaying Docs](https://www.replaymod.com/docs/#replaying)
 
-_(better, modpack specific tutorials coming soon)_
+This mod is not currently in the latest version of the pack, I'll leave these tutorials here anyways.
 
 ## GUI Editing
 _(coming soon)_
