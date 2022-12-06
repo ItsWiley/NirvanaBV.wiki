@@ -4,7 +4,7 @@ _(coming soon)_
 ## Litematica
 [Video Tutorial](https://www.youtube.com/watch?v=KFzyNtyN8qI)
 
-Note that due to server conflicts, the stick tool is replaced with PLACEHOLDER.
+Note that due to conflicts on specific multiplayer servers, the stick tool is replaced with PLACEHOLDER. This can be changed in Litematica settings.
 
 ## Replay Mod
 
