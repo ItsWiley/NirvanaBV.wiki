@@ -1,1 +1,1 @@
-_(coming soon)_
+To claim the 25% discount on any server you must first go to BisectHosting through the Nirvana affiliate link at https://bisecthosting.com/nirvana AND use code "nirvana" at checkout.
