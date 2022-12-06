@@ -16,8 +16,17 @@ First, install a compatible launcher, like [Curseforge](https://download.cursefo
 
 ## RAM Allocation
 _(coming soon)_
-## Controls
-_(coming soon)_
+## Notable Default Controls
+**G** - Toggle inventory overlay
+**Z** - See enlarged mini-map while held
+**B** - Create new waypoint
+**U** - Open waypoint management screen
+**M** - Open full-screen map
+**C** - Zoom
+**I** - View information about the block you're looking at while held
+**F7** - Toggle light overlay, this will show you where mobs can and can't spawn, more information here.
+**F9** - Take 4k screenshot, more information here.
+
 ## Playing Multiplayer
 Most multiplayer Minecraft servers have an outline somewhere in their rules on what is and isn't allowed in terms of client modification, ensure this pack meets those requirements on that server before use.
 
