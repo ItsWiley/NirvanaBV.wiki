@@ -1,4 +1,1 @@
-
-
-
-
+Nirvana - Better Vanilla is a Minecraft modpack dedicated to improvement of the gameplay quality on survival multiplayer servers and survival singleplayer worlds, this is achieved through improved GUI, menus, performance and quality of life tweaks.  
