@@ -1,4 +1,4 @@
-_(this list is updated to Version 3.1)_
+_(this list is updated to Fabric-1.18.2-3.1 but most of the information here is still valid)_
 
 ## **[Animatica](https://www.curseforge.com/minecraft/mc-mods/animatica)**
 A mod for loading OptiFine animations via the MCPatcher animated texture format.
