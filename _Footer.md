@@ -2,7 +2,7 @@
 
 [Curseforge Page](https://www.curseforge.com/minecraft/modpacks/nirvana-vanilla)
 
-[Modrinth Page (no longer updated)](https://modrinth.com/modpack/nirvana) 
+[Modrinth Page](https://modrinth.com/modpack/nirvana) 
 
 [Wiki (you're here!)](https://github.com/jwiley17/NirvanaBV/wiki)
 
