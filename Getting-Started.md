@@ -1,5 +1,5 @@
 ## Installation Guide
-First, install a compatible launcher, like [Curseforge](https://download.curseforge.com/) or [GDLauncher](https://gdevs.io/). I will only outline these two here but there are a few more launchers to choose from, the two listed are the best and most used two. 
+First, install a compatible launcher, like [Modrinth](https://modrinth.com/app), [Curseforge](https://download.curseforge.com/), or [GDLauncher](https://gdevs.io/). I will only outline these two here but there are a few more launchers to choose from, the two listed are the best and most used two. 
 
 ### Curseforge
 1. Click "Browse Modpacks"
@@ -13,6 +13,9 @@ First, install a compatible launcher, like [Curseforge](https://download.cursefo
 2. Search "Nirvana - Better Vanilla"
 3. Click "Download Latest"
 4. You're Done!
+
+### GDLauncher
+_(coming soon)_
 
 ## RAM Allocation
 _(coming soon)_
