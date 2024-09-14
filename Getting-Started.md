@@ -1,5 +1,5 @@
 ## Installation Guide
-First, install a compatible launcher, like [Modrinth](https://modrinth.com/app), [Curseforge](https://download.curseforge.com/), or [GDLauncher](https://gdevs.io/). I will only outline these two here but there are a few more launchers to choose from, the two listed are the best and most used two. 
+First, install a compatible launcher, like [Modrinth](https://modrinth.com/app), [Curseforge](https://download.curseforge.com/), or [GDLauncher](https://gdevs.io/). I will only outline these two here but there are a few more launchers to choose from, Nirvana supports launchers that take Modrinth or Curseforge packs. 
 
 ### Curseforge
 1. Click "Browse Modpacks"
