@@ -14,7 +14,7 @@ First, install a compatible launcher, like [Modrinth](https://modrinth.com/app),
 3. Click "Download Latest"
 4. You're Done!
 
-### GDLauncher
+### Modrinth
 _(coming soon)_
 
 ## RAM Allocation
