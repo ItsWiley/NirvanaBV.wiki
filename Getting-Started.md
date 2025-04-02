@@ -1,24 +1,30 @@
 ## Installation Guide
-First, install a compatible launcher, like [Modrinth](https://modrinth.com/app), [Curseforge](https://download.curseforge.com/), or [GDLauncher](https://gdevs.io/). I will only outline these two here but there are a few more launchers to choose from, Nirvana supports launchers that take Modrinth or Curseforge packs. 
+First, install a compatible launcher, like [Modrinth](https://modrinth.com/app), [Curseforge](https://download.curseforge.com/), or [GDLauncher](https://gdlauncher.com/). I will only outline these three here but there are a few more launchers to choose from, Nirvana supports launchers that take Modrinth or Curseforge packs. 
 
-### Curseforge
+### [Modrinth](https://modrinth.com/app) (recommended) 
+1. Click the magnifying glass.
+2. Search "Nirvana - Better Vanilla"
+3. Click Install
+4. You're Done!
+
+### [Curseforge](https://www.curseforge.com/download/app)
 1. Click "Browse Modpacks"
 2. Search "Nirvana - Better Vanilla"
 3. Click "Install"
 4. You're Done!
 
-### GDLauncher
+### [GDLauncher](https://gdlauncher.com/) 
 1. Click the small "+" button in the bottom left corner.
-2. Click "Curseforge"
+2. Click "Curseforge" or "Modrinth"
 2. Search "Nirvana - Better Vanilla"
 3. Click "Download Latest"
 4. You're Done!
 
-### Modrinth
-_(coming soon)_
 
 ## RAM Allocation
-_(coming soon)_
+[Curseforge](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/305/How-to-allocate-more-ram-in-the-CurseForge-launcher.html) 
+[Modrinth](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/573/How-to-allocate-more-ram-in-the-Modrinth-launcher.html)
+
 ## Notable Default Controls
 * **G** - Toggle inventory overlay
 * **Z** - See enlarged mini-map while held
