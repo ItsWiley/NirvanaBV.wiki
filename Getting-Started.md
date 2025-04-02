@@ -23,6 +23,7 @@ First, install a compatible launcher, like [Modrinth](https://modrinth.com/app),
 
 ## RAM Allocation
 [Curseforge](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/305/How-to-allocate-more-ram-in-the-CurseForge-launcher.html) 
+
 [Modrinth](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/573/How-to-allocate-more-ram-in-the-Modrinth-launcher.html)
 
 ## Notable Default Controls
