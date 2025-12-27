@@ -36,6 +36,7 @@ First, install a compatible launcher, like [Modrinth](https://modrinth.com/app),
 * **I** - View information about the block you're looking at while held
 * **F7** - Toggle light overlay, this will show you where mobs can and can't spawn, more information here.
 * **F9** - Take 4k screenshot, more information here.
+* **V** - Voice chat settings, more information here.
 
 ## Playing Multiplayer
 Most multiplayer Minecraft servers have an outline somewhere in their rules on what is and isn't allowed in terms of client modification, ensure this pack meets those requirements on that server before use.
