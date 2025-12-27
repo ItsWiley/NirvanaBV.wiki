@@ -6,6 +6,8 @@ _(coming soon)_
 
 Note that due to conflicts on specific multiplayer servers, the stick tool is replaced with PLACEHOLDER. This can be changed in Litematica settings.
 
+This mod is not currently in the latest version of the pack, I'll leave these tutorials here anyways.
+
 ## Replay Mod
 
 [Video Tutorial](https://www.youtube.com/watch?v=3aCrj9g2TqE)
