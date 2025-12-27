@@ -145,7 +145,7 @@ Sodium Extra aims to bring most of OptiFine's eye-candy options for Sodium; in a
 A library mod containing common code and utilities used by various mods within the Nirvana pack.
 
 ## **[Text Placeholder API](https://github.com/ItsWiley/NirvanaBV/wiki/Mods/)**
-A utility mod that allows other mods to use dynamic text placeholders for things like HUDs and messages.
+A library mod that allows other mods to use dynamic text placeholders for things like HUDs and messages.
 
 ## **[Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-fair-play-edition)**
 Xaero's minimap places a minimap in the corner of your screen. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#gui-editing) 
@@ -154,7 +154,7 @@ Xaero's minimap places a minimap in the corner of your screen. [More Info](https
 Xaero's World Map mod adds a self-writing fullscreen map to your Minecraft client. [More Info](https://github.com/jwiley17/NirvanaBV/wiki/Tutorials#in-game-map)
 
 ## **[YetAnotherConfigLib](https://github.com/ItsWiley/NirvanaBV/wiki/Mods/)**
-A modern, easy-to-use configuration library that provides the settings menus for many of the mods included.
+A library that provides the settings menus for many of the mods included.
 
 ## **[Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr)**
 Allows Nirvana to update without overriding configs players have set.
