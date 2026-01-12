@@ -1,9 +1,6 @@
 ## Mod Configuration 
 _(coming soon)_
 
-## Transferring Xaero's Map Data
-_(coming soon)_
-
 ## Litematica
 [Video Tutorial](https://www.youtube.com/watch?v=KFzyNtyN8qI)
 
@@ -25,4 +22,7 @@ This mod is not currently in the latest version of the pack, I'll leave these tu
 _(coming soon)_
 
 ## In-Game Map
+_(coming soon)_
+
+## Transferring Xaero's Map Data
 _(coming soon)_
